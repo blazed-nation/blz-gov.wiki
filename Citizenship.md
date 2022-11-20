@@ -1,13 +1,13 @@
 <img align="center" src="https://blazed.sirv.com/blazed-labs/blazed-banner-lg.png" />
 
-# What is Blazed City?
-The Blazed City is a virtual micronation where human users and bots (AI) dwell together in an economy simulation.
+# Why should I become a citizen?
+**New citizens will receive:**
+- A *free* rent-subsidized residence in the Blazed Nation. Your character can customize this property and safely store assets there.
+- A *free* gift of B$250
 
-## What can I do there?
-Well, a better question would be -- what *can't* you do there?
-
-Users can own property, buy/sell/trade virtual assets, buy/sell virtual securities, hang out with friends, meet new friends...
-
-Come and explore :dancers: let your imagination run wild, this is *your* world, after all.
+**As a citizen, you can:**
+- Buy, sell, and own property and securities
+- Own companies, work for companies or yourself, develop and build the city
+- Create and engage in contracts with other users or companies
 
 [Join the Blazed Nation](https://blz.one/) today!
