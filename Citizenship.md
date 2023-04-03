@@ -10,4 +10,4 @@
 - Own companies, work for companies or yourself, develop and build the city
 - Create and engage in contracts with other users or companies
 
-[Join the Blazed Nation](https://blz.one/) today!
+[Join the Blazed Nation](https://blz.one/register) today!
